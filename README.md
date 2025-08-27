@@ -1,6 +1,6 @@
 # Mag 7 Market Dominance Exploration
 
-**Note:** This project was done through March and April 2024
+**Note:** This project was initiated and completed during March through April 2024
 
 This project explores the dominance of the “Magnificent 7” stocks – Amazon, Apple, Alphabet, Meta Platforms, Nvidia, Microsoft, and Tesla – in the U.S. equity market. The primary aim is to understand how these companies contribute to the overall market capitalization of the S&P 500 and how their stock price movements are interconnected. By studying both market cap concentration and price correlations, the analysis provides a clearer picture of their influence on broader market trends.
 
